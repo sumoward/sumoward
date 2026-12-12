@@ -1,15 +1,37 @@
 ## Hi, I'm Brian 👋
 
-I'm a software developer in Ireland. I build small, free tools that do one job well and leave your data alone: no ads, no tracking, no accounts.
+I'm a software developer based in Dublin, Ireland.
 
+[![Learning Lab](https://img.shields.io/badge/Learning_Lab-sumoward.github.io-1f7a4c?style=for-the-badge)](https://sumoward.github.io)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/sumoward)
 
-### Things I've made
+### What this GitHub is about
 
-- 🥚 **[Egg, exactly](https://github.com/sumoward/egg-timer-chrome)**: a Chrome extension that times soft, medium and hard-boiled eggs, with an ice-bath timer built in.
-- 🛒 **[Grocery list for Android](https://github.com/sumoward/grocery-list-android)**: a shared family list with repeating items, a "What am I forgetting?" checklist, WhatsApp sharing and links to Irish supermarkets.
-- 🧾 **[BillSplit](https://github.com/sumoward/bill-splitter)**: snap a restaurant bill, tap who had what, and split the total.
+My GitHub is a **play area and public learning space** where I interplay with AI agents and code.
+
+It's not about building one monumental signature app. It's about **exploration, expansion, and change in the individual developer**—testing firsthand how I can work alongside AI across:
+
+- **Hardware & laptop** — Local-first Linux / Omarchy Quattro desktop plugins in Rust, QML, and Shell (`omarchy-meeting-hud`, `omarchy-kids-routine-board`, `omarchy-kids-spelling-bee`, `omarchy-pomodoro`)
+- **On the phone** — Native Kotlin + Jetpack Compose Android apps with Room, WorkManager, CameraX, and on-device ML Kit (`bill-splitter`, `grocery-list-android`, `egg-timer-android`)
+- **Through the browser** — Manifest V3 Chrome extensions in TypeScript and zero-build JS (`byok-text-fixer`, `ai-quota-dashboard`, `egg-timer-chrome`, `fitlimit`, `key-promoter-web`, `selpop`)
+- **Across languages** — Stepping outside comfort zones to learn how different ecosystems think (`learn-c`, `learn-elixir`, `rust-sample-app`, Python, TypeScript)
+- **Across AI products & agents** — Collaborating with coding agents, Bring-Your-Own-Key cloud models (OpenAI, Anthropic, Gemini), and local Ollama
+
+Along the way, I try to make small, free tools that do one job well and leave your data alone: **no ads, no tracking, no accounts**.
+
+👉 **Explore the full interactive showcase & manifesto at [sumoward.github.io](https://sumoward.github.io).**
+
+---
+
+### Documented Showcase Projects
+
+- ⌨️ **[BYOK Text Fixer](https://github.com/sumoward/byok-text-fixer)** ([Wiki](https://github.com/sumoward/byok-text-fixer/wiki)) — MV3 Chrome extension: one hotkey (`Alt+Shift+F`) fixes typos and punctuation in place via your own API key or local Ollama.
+- 🧾 **[BillSplit](https://github.com/sumoward/bill-splitter)** ([Wiki](https://github.com/sumoward/bill-splitter/wiki)) — Native Android app: snap a restaurant bill with CameraX, run on-device ML Kit OCR, assign items to diners, and split the total.
+- 🛒 **[Grocery list for Android](https://github.com/sumoward/grocery-list-android)** ([Wiki](https://github.com/sumoward/grocery-list-android/wiki)) — Shared family list with repeating items, a "What am I forgetting?" checklist, WhatsApp sharing, and links to Irish supermarkets.
+- 🥚 **[Egg, exactly](https://github.com/sumoward/egg-timer-chrome)** ([Wiki](https://github.com/sumoward/egg-timer-chrome/wiki)) — Zero-dependency Chrome extension for soft, medium, and hard-boiled eggs, with a 2-minute ice-bath timer and offscreen bell.
+
+---
 
 ### Support
 
-If one of my tools saved you time, or your eggs came out just right, you can [buy me a coffee](https://buymeacoffee.com/sumoward). It helps me keep building and maintaining them. Thank you ☕
+If one of my tools saved you time, sparked an idea, or your eggs came out just right, you can [buy me a coffee](https://buymeacoffee.com/sumoward). It helps me keep exploring, building, and maintaining them. Thank you ☕
