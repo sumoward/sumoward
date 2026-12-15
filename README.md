@@ -2,6 +2,22 @@
 
 I'm a software developer based in Dublin, Ireland.
 
+I'm a Senior Software Developer at TD Securities (Corporate & Investment Banking Technology, since July 2021), working mainly with Python, Flask and Azure. Before that I worked in energy trading at ElectroRoute and led a team at Propylon. Full career history is on [LinkedIn](https://www.linkedin.com/in/briangward/).
+
+**Start here:** this account has 150 public repositories — it's a lab, not a product line. The featured projects below are the best entry points.
+
+### Featured
+
+- 🚌 **[Dublin Ghost Buses](https://github.com/sumoward/dublin-ghost-buses)** ([site](https://sumoward.github.io/dublin-ghost-buses/) · [Wiki](https://github.com/sumoward/dublin-ghost-buses/wiki)) — Public FOI archive on Dublin Bus Route 14 "ghost buses": decision letters, RTPI audits and a collated dossier anyone can verify from the raw records.
+- 🎙️ **[Omarchy Meeting HUD](https://github.com/sumoward/omarchy-meeting-hud)** — Live call bar for Omarchy with mic/camera guard and optional local transcription.
+- 🛒 **[Grocery list for Android](https://github.com/sumoward/grocery-list-android)** — Shared family list with repeating items and Irish supermarket links.
+- 🧾 **[BillSplit](https://github.com/sumoward/bill-splitter)** — Snap a restaurant bill, on-device OCR, split the total.
+- ⌨️ **[BYOK Text Fixer](https://github.com/sumoward/byok-text-fixer)** — One hotkey fixes typos in place via your own API key or local Ollama.
+- 📊 **[AI Quota Dashboard](https://github.com/sumoward/ai-quota-dashboard)** — Chrome extension tracking AI token quotas.
+
+**Connect:** [Email](mailto:brian.g.ward@gmail.com) · [LinkedIn](https://www.linkedin.com/in/briangward/) · [GitHub Sponsors](https://github.com/sponsors/sumoward) · [Buy Me a Coffee](https://buymeacoffee.com/sumoward) · [Learning Lab](https://sumoward.github.io)
+
+
 [![Learning Lab](https://img.shields.io/badge/Learning_Lab-sumoward.github.io-1f7a4c?style=for-the-badge)](https://sumoward.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Brian_Ward-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/briangward/)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/sumoward)
