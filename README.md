@@ -8,11 +8,11 @@ I'm a Senior Software Developer at TD Securities (Corporate & Investment Banking
 
 ### Featured
 
+- 🤖 **[Pi Legion Swarm](https://github.com/sumoward/pi-legion-setup)** — My local multi-agent coding swarm: I run a lead agent and worker agents in isolated git worktrees, with cloud-first routing and local Qwen/Ollama fallback, on Windows/WSL2 or native Linux.
+- 🖥️ **[Omarchy Dev VM](https://github.com/sumoward/omarchy-dev-vm)** ([Wiki](https://github.com/sumoward/omarchy-dev-vm/wiki)) — My reproducible Omarchy developer VM setup, so I can spin up the same Omarchy environment anywhere.
 - 🚌 **[Dublin Ghost Buses](https://github.com/sumoward/dublin-ghost-buses)** ([site](https://sumoward.github.io/dublin-ghost-buses/) · [Wiki](https://github.com/sumoward/dublin-ghost-buses/wiki)) — Public FOI archive on Dublin Bus Route 14 "ghost buses": decision letters, RTPI audits and a collated dossier anyone can verify from the raw records.
 - 🎙️ **[Omarchy Meeting HUD](https://github.com/sumoward/omarchy-meeting-hud)** — Live call bar for Omarchy with mic/camera guard and optional local transcription.
 - 🛒 **[Grocery list for Android](https://github.com/sumoward/grocery-list-android)** — Shared family list with repeating items and Irish supermarket links.
-- 🧾 **[BillSplit](https://github.com/sumoward/bill-splitter)** — Snap a restaurant bill, on-device OCR, split the total.
-- ⌨️ **[BYOK Text Fixer](https://github.com/sumoward/byok-text-fixer)** — One hotkey fixes typos in place via your own API key or local Ollama.
 - 📊 **[AI Quota Dashboard](https://github.com/sumoward/ai-quota-dashboard)** — Chrome extension tracking AI token quotas.
 
 **Connect:** [Email](mailto:brian.g.ward@gmail.com) · [LinkedIn](https://www.linkedin.com/in/briangward/) · [GitHub Sponsors](https://github.com/sponsors/sumoward) · [Buy Me a Coffee](https://buymeacoffee.com/sumoward) · [Learning Lab](https://sumoward.github.io)
